@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Guía Definitiva de la Próstata Después de los 50</title>
+<style>
+  /* ===================== VARIABLES ===================== */
+  :root{
+    --azul-900:#06384d;
+    --azul-800:#0b4f6c;
+    --azul-600:#1b7a9e;
+    --azul-400:#3fa3c4;
+    --verde-700:#1f6e44;
+    --verde-500:#2e9d63;
+    --verde-300:#7fd1a3;
+    --acento:#e08a17;
+    --acento-claro:#f6b94a;
+    --gris-900:#1f2933;
+    --gris-700:#3a3f44;
+    --gris-500:#6b7280;
+    --gris-200:#e2e8ee;
+    --crema:#f7f4ee;
+    --fondo-suave:#f1f7fa;
+    --papel:#ffffff;
+  }
+  /* ===================== RESET / BASE ===================== */
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Segoe UI',Helvetica,Arial,sans-serif;
+    color:var(--gris-700);
+    line-height:1.75;
+    background:#dfe6ec;
+    font-size:16.5px;
+  }
+  /* ===================== SISTEMA DE PÁGINAS ===================== */
+  .page{
+    position:relative;
+    background:var(--papel);
+    width:820px;
+    min-height:1160px;
+    margin:26px auto;
+    padding:70px 78px 90px;
+    box-shadow:0 10px 30px rgba(0,0,0,.16);
+    overflow:hidden;
+  }
+  .page-num{
+    position:absolute;
+    bottom:34px;left:0;right:0;
+    text-align:center;
+    font-size:12.5px;
+    letter-spacing:1px;
+    color:var(--gris-500);
+  }
+  .page-num span{color:var(--azul-600);font-weight:700;}
+  .running-head{
+    position:absolute;
+    top:30px;left:78px;right:78px;
+    display:flex;justify-content:space-between;
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--azul-400);
+    border-bottom:1px solid var(--gris-200);
+    padding-bottom:8px;
+  }
+  /* ===================== TIPOGRAFÍA ===================== */
+  h1,h2,h3,h4{font-family:'Georgia','Times New Roman',serif;color:var(--azul-800);line-height:1.22;}
+  h2.section-title{font-size:30px;margin:0 0 26px;color:var(--azul-900);}
+  h3{font-size:23px;margin:34px 0 10px;color:var(--azul-600);}
+  h4{font-size:18.5px;margin:24px 0 6px;color:var(--gris-900);}
+  p{margin:13px 0;text-align:justify;}
+  .lead{font-size:18.5px;color:var(--gris-700);font-style:italic;line-height:1.7;}
+  ul,ol{margin:14px 0 14px 8px;padding-left:24px;}
+  li{margin:9px 0;}
+  strong{color:var(--azul-900);}
+  em{color:var(--gris-900);}
+  .dropcap::first-letter{
+    float:left;font-family:Georgia,serif;font-size:64px;line-height:52px;
+    padding:6px 12px 0 0;color:var(--verde-500);font-weight:700;
+  }
+  /* ===================== PORTADA ===================== */
+  .cover{
+    padding:0;
+    background:radial-gradient(circle at 30% 18%,#1b7a9e 0%,#0b4f6c 45%,#06384d 100%);
+    color:#fff;
+    display:flex;flex-direction:column;
+  }
+  .cover-inner{padding:64px 70px;display:flex;flex-direction:column;height:100%;min-height:1160px;}
+  .cover .brand{
+    font-size:13px;letter-spacing:5px;text-transform:uppercase;
+    opacity:.85;border:1px solid rgba(255,255,255,.45);
+    align-self:flex-start;padding:9px 20px;border-radius:30px;
+  }
+  .cover h1{
+    color:#fff;font-size:54px;line-height:1.1;margin-top:34px;font-weight:800;
+    text-shadow:0 3px 14px rgba(0,0,0,.3);
+  }
+  .cover h1 .hl{color:#ffd27a;}
+  .cover .sub{
+    font-family:Georgia,serif;font-style:italic;font-size:22px;
+    margin-top:22px;max-width:560px;opacity:.95;line-height:1.55;
+  }
+  .cover-art{flex:1;display:flex;align-items:center;justify-content:center;margin:18px 0;}
+  .cover .footer-strip{
+    border-top:1px solid rgba(255,255,255,.25);
+    padding-top:22px;display:flex;justify-content:space-between;align-items:center;
+    font-size:13px;letter-spacing:1px;
+  }
+  .cover .badge-pill{background:#ffd27a;color:#06384d;font-weight:700;padding:8px 18px;border-radius:30px;letter-spacing:1px;}
+  /* ===================== CAPÍTULO INTRO ===================== */
+  .chapter-opener{
+    background:linear-gradient(160deg,#0b4f6c,#06384d);
+    color:#fff;padding:0;display:flex;flex-direction:column;
+  }
+  .chapter-opener .co-inner{padding:90px 78px;display:flex;flex-direction:column;height:100%;min-height:1160px;justify-content:center;}
+  .chapter-opener .co-num{font-size:120px;font-family:Georgia,serif;font-weight:700;color:rgba(255,255,255,.16);line-height:1;}
+  .chapter-opener .co-tag{font-size:14px;letter-spacing:4px;text-transform:uppercase;color:#ffd27a;margin-top:10px;}
+  .chapter-opener h1{color:#fff;font-size:46px;margin-top:14px;line-height:1.12;max-width:620px;}
+  .chapter-opener .co-desc{margin-top:24px;font-family:Georgia,serif;font-style:italic;font-size:19px;opacity:.92;max-width:560px;}
+  .chapter-opener .co-art{margin-top:40px;}
+  /* ===================== COMPONENTES ===================== */
+  .box{border-radius:10px;padding:24px 28px;margin:26px 0;font-size:16px;line-height:1.7;}
+  .box h4{margin-top:0;}
+  .box-tip{background:#e8f7ef;border-left:6px solid var(--verde-500);}
+  .box-tip h4{color:var(--verde-700);}
+  .box-alert{background:#fdeceb;border-left:6px solid #d64545;}
+  .box-alert h4{color:#b03030;}
+  .box-info{background:var(--fondo-suave);border-left:6px solid var(--azul-600);}
+  .box-info h4{color:var(--azul-800);}
+  .box-quote{
+    background:var(--crema);border-left:6px solid var(--acento);
+    font-family:Georgia,serif;font-style:italic;font-size:19px;color:var(--gris-900);
+  }
+  .disclaimer{
+    background:#fff8ed;border:1px solid #f0c987;border-left:6px solid var(--acento);
+    padding:24px 28px;border-radius:8px;font-size:15px;color:#7a4f0a;line-height:1.7;
+  }
+  .disclaimer strong{color:#92400e;}
+  table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;}
+  th{background:var(--azul-800);color:#fff;text-align:left;padding:13px 15px;font-family:'Segoe UI',Arial,sans-serif;}
+  td{padding:12px 15px;border-bottom:1px solid var(--gris-200);vertical-align:top;}
+  tr:nth-child(even) td{background:#f6fafc;}
+  .check{list-style:none;padding-left:0;}
+  .check li{position:relative;padding-left:34px;margin:11px 0;}
+  .check li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--verde-500);}
+  .check li::after{content:"";position:absolute;left:7px;top:7px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(43deg);}
+  /* Infografía: tarjetas */
+  .grid{display:flex;flex-wrap:wrap;gap:18px;margin:24px 0;}
+  .card{flex:1 1 calc(50% - 18px);background:var(--fondo-suave);border:1px solid var(--gris-200);border-radius:12px;padding:22px;}
+  .card .ico{width:54px;height:54px;margin-bottom:12px;}
+  .card h4{margin:0 0 6px;color:var(--azul-800);}
+  .card p{margin:0;font-size:14.5px;text-align:left;}
+  .stat-row{display:flex;gap:18px;margin:26px 0;}
+  .stat{flex:1;background:linear-gradient(160deg,#0b4f6c,#1b7a9e);color:#fff;border-radius:12px;padding:22px;text-align:center;}
+  .stat .num{font-size:38px;font-weight:800;font-family:Georgia,serif;color:#ffd27a;}
+  .stat .lbl{font-size:13px;opacity:.9;margin-top:6px;}
+  .divider{display:flex;align-items:center;gap:14px;margin:34px 0;color:var(--azul-400);}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--gris-200);}
+  .figure{margin:28px 0;text-align:center;}
+  .figure svg{max-width:100%;}
+  .figcaption{font-size:13px;color:var(--gris-500);font-style:italic;margin-top:10px;}
+  .bonus-tag{display:inline-block;background:var(--acento);color:#fff;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:7px 18px;border-radius:30px;margin-bottom:16px;}
+  .final-page{background:linear-gradient(160deg,#0b4f6c,#1f6e44);color:#fff;}
+  /* ===================== TOC ===================== */
+  .toc-item{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dotted #c4d2da;}
+  .toc-item .tnum{background:var(--azul-800);color:#fff;min-width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-family:Georgia,serif;}
+  .toc-item .ttext{flex:1;font-size:16.5px;color:var(--gris-900);}
+  .toc-item .tpage{color:var(--azul-600);font-weight:700;}
+  /* ===================== BARRA IMPRESIÓN ===================== */
+  .print-bar{position:sticky;top:0;z-index:50;background:var(--azul-900);color:#fff;text-align:center;padding:13px;font-size:15px;}
+  .print-bar button{background:var(--acento);color:#fff;border:none;padding:9px 22px;border-radius:6px;font-size:15px;cursor:pointer;margin-left:12px;font-weight:600;}
+  /* ===================== IMPRESIÓN ===================== */
+  @media print{
+    body{background:#fff;font-size:11.5pt;}
+    .no-print{display:none!important;}
+    .page{width:100%;min-height:100vh;margin:0;padding:54px 60px 70px;box-shadow:none;page-break-after:always;}
+    .cover,.chapter-opener,.final-page{page-break-after:always;}
+    .cover-inner,.chapter-opener .co-inner{min-height:96vh;}
+    h2,h3,h4{page-break-after:avoid;}
+    table,.box,.figure,.grid,.stat-row,.card{page-break-inside:avoid;}
+    a{color:inherit;text-decoration:none;}
+  }
+  @page{size:A4;margin:0;}
+</style>
+</head>
+<body>
+<div class="print-bar no-print">
+  📘 Para exportar tu ebook a PDF: pulsa el botón o usa Ctrl/Cmd + P → destino "Guardar como PDF" (activa "Gráficos de fondo").
+  <button onclick="window.print()">🖨️ Guardar como PDF</button>
+</div>
+
+
+<!-- ========================= PORTADA ========================= -->
+<div class="page cover">
+  <div class="cover-inner">
+    <div class="brand">Salud Masculina · Bienestar después de los 50</div>
+    <h1>La Guía Definitiva de la <span class="hl">Próstata</span> Después de los 50</h1>
+    <p class="sub">Cómo reducir los síntomas urinarios, proteger tu próstata y recuperar tu calidad de vida de forma natural.</p>
+
+    <div class="cover-art">
+      <svg width="430" height="430" viewBox="0 0 430 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de salud y protección de la próstata">
+        <defs>
+          <linearGradient id="shieldG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffe3a6"/>
+            <stop offset="1" stop-color="#e08a17"/>
+          </linearGradient>
+          <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7fd1a3"/>
+            <stop offset="1" stop-color="#2e9d63"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="0.5" cy="0.4" r="0.6">
+            <stop offset="0" stop-color="#3fa3c4" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#06384d" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="215" cy="205" r="200" fill="url(#glow)"/>
+        <circle cx="215" cy="205" r="168" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2" stroke-dasharray="4 10"/>
+        <circle cx="215" cy="205" r="140" fill="none" stroke="url(#ringG)" stroke-width="6" stroke-linecap="round" stroke-dasharray="610 270" transform="rotate(-90 215 205)"/>
+        <!-- Escudo -->
+        <path d="M215 95 l86 30 v74 c0 70 -47 112 -86 128 c-39 -16 -86 -58 -86 -128 v-74 z" fill="url(#shieldG)" stroke="#fff" stroke-width="3"/>
+        <!-- Cruz médica -->
+        <g fill="#06384d">
+          <rect x="200" y="150" width="30" height="100" rx="6"/>
+          <rect x="165" y="185" width="100" height="30" rx="6"/>
+        </g>
+        <!-- pulso -->
+        <path d="M120 300 h54 l14 -30 l20 56 l16 -36 h60" fill="none" stroke="#ffd27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="footer-strip">
+      <span class="badge-pill">PLAN DE 30 DÍAS INCLUIDO</span>
+      <span>GUÍA PRÁCTICA · 3 BONOS · MÉTODO NATURAL</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========================= PÁGINA LEGAL ========================= -->
+<div class="page">
+  <div class="running-head"><span>La Guía Definitiva de la Próstata</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Derechos de autor</h2>
+  <p><strong>La Guía Definitiva de la Próstata Después de los 50</strong></p>
+  <p>Cómo reducir los síntomas urinarios, proteger tu próstata y recuperar tu calidad de vida de forma natural.</p>
+  <div class="divider"></div>
+  <p>Todos los derechos reservados. Ninguna parte de esta publicación puede ser reproducida, distribuida o transmitida en cualquier forma o por cualquier medio —incluyendo fotocopias, grabaciones u otros métodos electrónicos o mecánicos— sin el permiso previo y por escrito del autor, salvo en el caso de citas breves recogidas en reseñas y otros usos no comerciales permitidos por la ley de derechos de autor.</p>
+  <p>El uso no autorizado de este material constituye una infracción de los derechos de propiedad intelectual.</p>
+  <p style="margin-top:30px;color:var(--gris-500);font-size:14px;">Primera edición digital · Distribución exclusiva a compradores autorizados.</p>
+  <div class="box box-info" style="margin-top:40px;">
+    <h4>Una palabra antes de empezar</h4>
+    <p style="margin:0;text-align:left;">Has tomado una decisión importante: informarte para cuidar tu salud. Esta guía está pensada para acompañarte paso a paso, con un lenguaje claro y sin tecnicismos innecesarios. Léela con calma, subraya lo que más te sirva y, sobre todo, <strong>pásala a la acción</strong>. El conocimiento solo transforma vidas cuando se aplica.</p>
+  </div>
+  <div class="page-num">Página <span>2</span></div>
+</div>
+
+<!-- ========================= AVISO MÉDICO ========================= -->
+<div class="page">
+  <div class="running-head"><span>Aviso importante</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Aviso médico importante</h2>
+  <div class="figure">
+    <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="60" cy="60" r="56" fill="#fff8ed" stroke="#e08a17" stroke-width="4"/>
+      <path d="M60 30 v40" stroke="#e08a17" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="60" cy="88" r="6" fill="#e08a17"/>
+    </svg>
+  </div>
+  <div class="disclaimer">
+    <p><strong>Este ebook tiene fines exclusivamente informativos y educativos.</strong> No sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de la salud cualificado.</p>
+    <p style="margin-top:14px;">La información aquí presentada no debe utilizarse para autodiagnosticarse, automedicarse ni para suspender, iniciar o modificar tratamientos por cuenta propia. Cada persona es diferente. Antes de cambiar tu alimentación, comenzar suplementos o rutinas de ejercicio, o tomar cualquier decisión sobre medicamentos como la tamsulosina, <strong>consulta siempre con tu médico de confianza</strong>, especialmente si padeces otras enfermedades o tomas otros fármacos.</p>
+    <p style="margin-top:14px;">Ante cualquier síntoma de alarma —como sangre en la orina, imposibilidad de orinar, fiebre alta o dolor intenso— acude a un servicio médico sin demora.</p>
+    <p style="margin-top:14px;">El autor y los distribuidores de esta obra no se hacen responsables de las decisiones tomadas a partir de su lectura. La responsabilidad sobre tu salud recae siempre en ti y en tu equipo médico.</p>
+  </div>
+  <div class="page-num">Página <span>3</span></div>
+</div>
+
+<!-- ========================= CARTA DEL AUTOR ========================= -->
+<div class="page">
+  <div class="running-head"><span>Carta de bienvenida</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Antes de comenzar: una carta para ti</h2>
+  <p class="lead">Si estás leyendo esto, probablemente algo te ha empezado a incomodar.</p>
+  <p class="dropcap">Quizás te levantas dos o tres veces cada noche para ir al baño y ya no recuerdas la última vez que dormiste de un tirón. Tal vez notas que el chorro de orina no es el de antes, que tienes que esperar, o que sientes que la vejiga nunca se vacía del todo. Puede que hayas empezado a evitar viajes largos, reuniones o salidas, simplemente porque siempre estás pendiente de dónde está el baño más cercano.</p>
+  <p>Si te identificas con algo de esto, quiero que sepas dos cosas. La primera: <strong>no estás solo</strong>. Lo que sientes le ocurre a millones de hombres a partir de los 50 años, y forma parte de un proceso natural del cuerpo. La segunda, y más importante: <strong>se puede mejorar muchísimo</strong>.</p>
+  <p>Durante años se ha tratado el tema de la próstata como algo tabú, algo de lo que "no se habla". El resultado es que demasiados hombres sufren en silencio, resignados, pensando que no hay nada que hacer. Y eso es profundamente falso.</p>
+  <p>Esta guía nace para romper ese silencio. Aquí vas a encontrar, explicado de forma sencilla y ordenada, todo lo que necesitas entender sobre tu próstata: por qué cambia con la edad, qué síntomas debes vigilar, qué alimentos la perjudican y cuáles la protegen, cómo recuperar tu descanso nocturno y, sobre todo, un <strong>plan práctico de 30 días</strong> para empezar a sentirte mejor desde ya.</p>
+  <p>No te prometo milagros: te prometo información honesta, herramientas reales y un camino claro. El resto depende de ti.</p>
+  <p style="margin-top:24px;">Vamos a empezar. Tu calidad de vida lo merece.</p>
+  <div class="page-num">Página <span>4</span></div>
+</div>
+
+<!-- ========================= ÍNDICE ========================= -->
+<div class="page">
+  <div class="running-head"><span>Contenido</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Contenido de la guía</h2>
+  <div class="toc-item"><span class="tnum">1</span><span class="ttext">La verdad que nadie te explica sobre la próstata</span><span class="tpage">9</span></div>
+  <div class="toc-item"><span class="tnum">2</span><span class="ttext">Los 7 síntomas que indican que tu próstata está sufriendo</span><span class="tpage">13</span></div>
+  <div class="toc-item"><span class="tnum">3</span><span class="ttext">Los alimentos que inflaman la próstata</span><span class="tpage">16</span></div>
+  <div class="toc-item"><span class="tnum">4</span><span class="ttext">Los alimentos que ayudan a proteger la próstata</span><span class="tpage">19</span></div>
+  <div class="toc-item"><span class="tnum">5</span><span class="ttext">La verdad sobre la Tamsulosina</span><span class="tpage">22</span></div>
+  <div class="toc-item"><span class="tnum">6</span><span class="ttext">Cómo dormir toda la noche sin levantarte constantemente</span><span class="tpage">25</span></div>
+  <div class="toc-item"><span class="tnum">7</span><span class="ttext">Señales de alerta que podrían indicar cáncer de próstata</span><span class="tpage">28</span></div>
+  <div class="toc-item"><span class="tnum">8</span><span class="ttext">Plan de 30 días para mejorar tu salud prostática</span><span class="tpage">31</span></div>
+  <div class="toc-item"><span class="tnum">+</span><span class="ttext">Bonos: lista de compras, menú de 7 días y checklist de seguimiento</span><span class="tpage">33</span></div>
+  <div class="page-num">Página <span>5</span></div>
+</div>
+
+<!-- ========================= INTRODUCCIÓN ========================= -->
+<div class="page">
+  <div class="running-head"><span>Introducción</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Introducción: por qué esta guía puede cambiar tu día a día</h2>
+  <p class="dropcap">La próstata es probablemente el órgano del que menos hablan los hombres y, paradójicamente, uno de los que más influye en su bienestar a partir de cierta edad. Cuando funciona bien, ni siquiera notamos que existe. Pero cuando empieza a dar problemas, puede afectar el sueño, el ánimo, la vida social e incluso la autoestima.</p>
+  <p>La buena noticia es que la mayoría de los problemas de próstata más frecuentes <strong>no son graves</strong> y, además, responden muy bien a cambios en el estilo de vida. La alimentación, la hidratación, el descanso, el ejercicio y unos cuantos hábitos sencillos pueden marcar una diferencia enorme en cómo te sientes cada día.</p>
+
+  <div class="stat-row">
+    <div class="stat"><div class="num">+50%</div><div class="lbl">de los hombres mayores de 50 años presentan algún grado de agrandamiento de la próstata</div></div>
+    <div class="stat"><div class="num">8 de 10</div><div class="lbl">mejoran su calidad de vida al ajustar hábitos y alimentación</div></div>
+    <div class="stat"><div class="num">30</div><div class="lbl">días es lo que necesitas para notar cambios reales con este plan</div></div>
+  </div>
+
+  <h3>Cómo aprovechar al máximo esta guía</h3>
+  <ul>
+    <li><strong>Léela en orden.</strong> Cada capítulo construye sobre el anterior: primero entenderás qué pasa, luego qué hacer.</li>
+    <li><strong>Subraya y anota.</strong> Marca las ideas que más se ajusten a tu situación.</li>
+    <li><strong>Aplica el plan de 30 días.</strong> Es el corazón práctico de todo lo que aprenderás.</li>
+    <li><strong>Usa los bonos.</strong> La lista de compras, el menú y el checklist están diseñados para facilitarte la acción.</li>
+    <li><strong>Comparte con tu médico.</strong> Lleva tus dudas y tu checklist a la próxima consulta.</li>
+  </ul>
+
+  <div class="box box-quote">
+    "Cuidar la próstata no es una tarea de un día, es una forma de vivir mejor cada día."
+  </div>
+  <p>Estás a punto de dar el primer paso. Pasa la página y descubramos juntos la verdad que casi nadie te ha explicado sobre tu próstata.</p>
+  <div class="page-num">Página <span>6</span></div>
+</div>
+
+
+<!-- ===== separador para llegar a pág 9 (página de respiro / cita) ===== -->
+<div class="page">
+  <div class="running-head"><span>Parte I · Comprender</span><span>Después de los 50</span></div>
+  <div style="display:flex;flex-direction:column;justify-content:center;height:980px;text-align:center;">
+    <div class="figure">
+      <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="80" cy="80" r="74" fill="#f1f7fa" stroke="#1b7a9e" stroke-width="3"/>
+        <path d="M80 36 a44 44 0 1 1 -31 75" fill="none" stroke="#2e9d63" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="80" cy="80" r="14" fill="#e08a17"/>
+      </svg>
+    </div>
+    <h2 class="section-title" style="border:none;">Parte I</h2>
+    <p class="lead" style="max-width:520px;margin:0 auto;">Entender qué ocurre en tu cuerpo es el primer paso para recuperar el control. En esta primera parte conocerás tu próstata como nunca antes.</p>
+  </div>
+  <div class="page-num">Página <span>7</span></div>
+</div>
+
+<!-- ========================= CAPÍTULO 1 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap1">
+  <div class="co-inner">
+    <div class="co-num">01</div>
+    <div class="co-tag">Capítulo uno</div>
+    <h1>La verdad que nadie te explica sobre la próstata</h1>
+    <p class="co-desc">Qué es realmente, por qué crece con los años y cómo distinguir lo normal de lo que sí debe preocuparte.</p>
+    <div class="co-art">
+      <svg width="220" height="120" viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 95 h40 l12 -26 l18 50 l16 -64 l14 40 h86" fill="none" stroke="#ffd27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 1 — PÁGINA 1 (qué es + anatomía) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 1 · La verdad sobre la próstata</span><span>Después de los 50</span></div>
+  <h3>¿Qué es exactamente la próstata?</h3>
+  <p class="dropcap">La próstata es una glándula pequeña, del tamaño aproximado de una nuez, que forma parte del sistema reproductor masculino. Pesa entre 20 y 25 gramos en un hombre joven y sano, y se sitúa justo debajo de la vejiga, rodeando por completo la uretra: el conducto por el que sale tanto la orina como el semen.</p>
+  <p>Su función principal es producir parte del <strong>líquido seminal</strong>, ese fluido que nutre, protege y transporta a los espermatozoides. Además, sus fibras musculares ayudan a impulsar el semen durante la eyaculación. En otras palabras: aunque pequeña, la próstata juega un papel central en la fertilidad y en la función sexual masculina.</p>
+
+  <div class="figure">
+    <svg width="540" height="320" viewBox="0 0 540 320" xmlns="http://www.w3.org/2000/svg" aria-label="Diagrama de la próstata, la vejiga y la uretra">
+      <defs>
+        <linearGradient id="bladderG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f0"/><stop offset="1" stop-color="#7fc1da"/></linearGradient>
+        <linearGradient id="prostG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b94a"/><stop offset="1" stop-color="#e08a17"/></linearGradient>
+      </defs>
+      <rect x="0" y="0" width="540" height="320" fill="#f7fafc" rx="14"/>
+      <!-- vejiga -->
+      <ellipse cx="210" cy="110" rx="95" ry="78" fill="url(#bladderG)" stroke="#3fa3c4" stroke-width="3"/>
+      <text x="210" y="108" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#06384d" font-weight="700">Vejiga</text>
+      <text x="210" y="130" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12" fill="#0b4f6c">(almacena la orina)</text>
+      <!-- próstata -->
+      <ellipse cx="210" cy="212" rx="52" ry="40" fill="url(#prostG)" stroke="#b86d09" stroke-width="3"/>
+      <text x="210" y="210" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#fff" font-weight="700">Próstata</text>
+      <!-- uretra -->
+      <rect x="202" y="186" width="16" height="120" rx="8" fill="#dcecf3" stroke="#3fa3c4" stroke-width="2"/>
+      <!-- conexión vejiga-prostata -->
+      <rect x="200" y="170" width="20" height="30" fill="url(#bladderG)"/>
+      <!-- etiquetas -->
+      <line x1="262" y1="212" x2="360" y2="212" stroke="#b86d09" stroke-width="2"/>
+      <circle cx="360" cy="212" r="4" fill="#b86d09"/>
+      <text x="372" y="208" font-family="Segoe UI,Arial" font-size="13" fill="#7a4f0a" font-weight="700">Rodea la uretra</text>
+      <text x="372" y="226" font-family="Segoe UI,Arial" font-size="12" fill="#7a4f0a">Si crece, la comprime</text>
+      <line x1="210" y1="300" x2="210" y2="312" stroke="#3fa3c4" stroke-width="2"/>
+      <text x="210" y="316" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12" fill="#0b4f6c">Uretra → salida de la orina</text>
+    </svg>
+    <div class="figcaption">Figura 1. La próstata rodea la uretra, justo debajo de la vejiga. Esta ubicación explica casi todos los síntomas urinarios.</div>
+  </div>
+
+  <p>Fíjate bien en ese detalle anatómico, porque es la clave de todo: la próstata <strong>abraza</strong> la uretra. Cuando la glándula aumenta de tamaño, aprieta ese conducto como una mano que cierra una manguera. Por eso, cuando la próstata empieza a crecer, el primer aviso casi siempre es <em>urinario</em>: el chorro pierde fuerza, cuesta empezar, o sientes que no vacías del todo.</p>
+  <div class="page-num">Página <span>9</span></div>
+</div>
+
+<!-- ===== CAP 1 — PÁGINA 2 (por qué crece + gráfico) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 1 · La verdad sobre la próstata</span><span>Después de los 50</span></div>
+  <h3>¿Por qué crece con la edad?</h3>
+  <p>A partir de los 40-50 años, los cambios hormonales propios del envejecimiento hacen que la próstata tienda a crecer de forma natural. Este crecimiento benigno tiene un nombre técnico: <strong>hiperplasia prostática benigna</strong>, o HPB. Y aquí conviene detenerse en una palabra: <em>benigna</em>. Significa que <strong>no es cáncer</strong> y que no se convierte en cáncer.</p>
+  <p>La HPB es, sencillamente, uno de los procesos más comunes del envejecimiento masculino, tan frecuente como las canas, la vista cansada o la pérdida de masa muscular. No es una enfermedad rara ni una sentencia: es algo que, en mayor o menor medida, viven la mayoría de los hombres con el paso de las décadas.</p>
+
+  <div class="figure">
+    <svg width="540" height="280" viewBox="0 0 540 280" xmlns="http://www.w3.org/2000/svg" aria-label="Gráfico: frecuencia de agrandamiento de próstata por edad">
+      <rect x="0" y="0" width="540" height="280" fill="#f7fafc" rx="14"/>
+      <text x="270" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#06384d" font-weight="700">¿Qué tan común es el agrandamiento por edad?</text>
+      <!-- ejes -->
+      <line x1="70" y1="230" x2="500" y2="230" stroke="#9bb3c0" stroke-width="2"/>
+      <line x1="70" y1="60" x2="70" y2="230" stroke="#9bb3c0" stroke-width="2"/>
+      <!-- barras -->
+      <g font-family="Segoe UI,Arial" font-size="12" fill="#0b4f6c" text-anchor="middle">
+        <rect x="100" y="170" width="60" height="60" rx="5" fill="#7fd1a3"/><text x="130" y="160">~20%</text><text x="130" y="248">40s</text>
+        <rect x="200" y="130" width="60" height="100" rx="5" fill="#3fa3c4"/><text x="230" y="120">~50%</text><text x="230" y="248">50s</text>
+        <rect x="300" y="95" width="60" height="135" rx="5" fill="#1b7a9e"/><text x="330" y="85">~65%</text><text x="330" y="248">60s</text>
+        <rect x="400" y="70" width="60" height="160" rx="5" fill="#0b4f6c"/><text x="430" y="60">~80%</text><text x="430" y="248">70s+</text>
+      </g>
+    </svg>
+    <div class="figcaption">Figura 2. La proporción de hombres con algún grado de agrandamiento prostático aumenta con cada década (cifras orientativas).</div>
+  </div>
+
+  <p>Como ves en la gráfica, no se trata de "tener mala suerte": es estadísticamente lo esperable. Lo importante no es <em>si</em> la próstata crecerá, sino <strong>cómo te preparas para que ese crecimiento afecte lo menos posible tu vida diaria</strong>. Y de eso trata, precisamente, esta guía.</p>
+
+  <div class="box box-info">
+    <h4>Dato clave para recordar</h4>
+    <p style="margin:0;text-align:left;">Una próstata sana pesa unos 20-25 gramos. Con la edad puede duplicar o triplicar su tamaño. Pero "más grande" no siempre significa "más síntomas": hay hombres con próstatas muy agrandadas y pocas molestias, y al revés. Lo que cuenta es <strong>cómo te sientes</strong>.</p>
+  </div>
+  <div class="page-num">Página <span>10</span></div>
+</div>
+
+<!-- ===== CAP 1 — PÁGINA 3 (mitos y realidades) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 1 · La verdad sobre la próstata</span><span>Después de los 50</span></div>
+  <h3>Mitos y realidades que debes desterrar</h3>
+  <p>Alrededor de la próstata se han tejido muchos mitos que generan miedo innecesario o, peor aún, hacen que algunos hombres no busquen ayuda a tiempo. Vamos a aclararlos uno por uno:</p>
+  <table>
+    <tr><th style="width:42%;">El mito que has escuchado</th><th>La realidad</th></tr>
+    <tr><td>"Si la próstata crece, es cáncer."</td><td>El agrandamiento más frecuente es benigno (HPB) y <strong>no</strong> se transforma en cáncer. Son procesos distintos.</td></tr>
+    <tr><td>"Tener síntomas urinarios a mi edad es normal, no hay nada que hacer."</td><td>Es frecuente, sí, pero <strong>no</strong> hay que resignarse: existen muchas formas de aliviar los síntomas y mejorar tu calidad de vida.</td></tr>
+    <tr><td>"La actividad sexual daña o desgasta la próstata."</td><td>No la daña. Una vida sexual saludable forma parte natural del bienestar masculino.</td></tr>
+    <tr><td>"Si no tengo molestias, no necesito ninguna revisión."</td><td>Algunos problemas serios pueden ser silenciosos al principio. Los chequeos preventivos siguen siendo importantes.</td></tr>
+    <tr><td>"Lo natural nunca tiene riesgos."</td><td>Incluso los productos naturales y suplementos pueden interactuar con medicamentos. Coméntalo siempre con tu médico.</td></tr>
+    <tr><td>"Beber menos agua mejora los síntomas."</td><td>Falso y peligroso: deshidratarte concentra la orina e irrita la vejiga. Lo correcto es <strong>repartir</strong> los líquidos (lo verás en el Capítulo 6).</td></tr>
+  </table>
+  <div class="box box-quote">"El conocimiento elimina el miedo. Y un hombre informado toma mejores decisiones sobre su salud."</div>
+  <div class="page-num">Página <span>11</span></div>
+</div>
+
+<!-- ===== CAP 1 — PÁGINA 4 (cuándo preocuparse) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 1 · La verdad sobre la próstata</span><span>Después de los 50</span></div>
+  <h3>¿Cuándo debes preocuparte de verdad?</h3>
+  <p>No todos los cambios urinarios son una emergencia. De hecho, la mayoría se instalan poco a poco y tienen solución. Sin embargo, hay ciertas señales que merecen una visita al médico <strong>más pronto que tarde</strong>. Apréndelas bien:</p>
+
+  <div class="box box-alert">
+    <h4>Consulta a tu médico sin demora si notas:</h4>
+    <ul style="margin-bottom:0;">
+      <li><strong>Sangre</strong> en la orina o en el semen.</li>
+      <li><strong>Imposibilidad total o casi total para orinar</strong> (retención urinaria): esto puede ser una urgencia.</li>
+      <li><strong>Dolor intenso</strong> al orinar, acompañado de fiebre o escalofríos.</li>
+      <li><strong>Pérdida de peso</strong> sin explicación, dolor en los huesos o cansancio extremo.</li>
+      <li>Síntomas urinarios que <strong>empeoran rápidamente</strong> y afectan tu vida diaria.</li>
+    </ul>
+  </div>
+
+  <p>Estos signos no significan automáticamente algo grave, pero sí justifican una evaluación profesional cuanto antes. La detección temprana es, en medicina, una de tus mejores aliadas.</p>
+
+  <h3>Lo que llevarás de este capítulo</h3>
+  <ul class="check">
+    <li>La próstata es una glándula pequeña que rodea la uretra; por eso sus problemas se notan al orinar.</li>
+    <li>Crece de forma natural con la edad (HPB), y eso <strong>no</strong> es cáncer.</li>
+    <li>Muchos mitos generan miedo innecesario: ahora sabes separarlos de la realidad.</li>
+    <li>Hay señales de alarma concretas que exigen atención médica rápida.</li>
+  </ul>
+  <div class="box box-tip">
+    <h4>Tu primer paso de acción</h4>
+    <p style="margin:0;text-align:left;">Antes de pasar al siguiente capítulo, dedica dos minutos a observarte sin juzgarte: ¿cuántas veces te levantas por la noche? ¿Cómo es tu chorro? Anótalo. Ese pequeño registro será tu punto de partida para medir tu progreso.</p>
+  </div>
+  <div class="page-num">Página <span>12</span></div>
+</div>
+
+
+<!-- ========================= CAPÍTULO 2 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap2">
+  <div class="co-inner">
+    <div class="co-num">02</div>
+    <div class="co-tag">Capítulo dos</div>
+    <h1>Los 7 síntomas que indican que tu próstata está sufriendo</h1>
+    <p class="co-desc">Aprende a escuchar las señales de tu cuerpo antes de que afecten tu descanso, tu ánimo y tu vida social.</p>
+    <div class="co-art">
+      <svg width="240" height="90" viewBox="0 0 240 90" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#ffd27a" stroke-width="4" stroke-linecap="round">
+          <circle cx="30" cy="45" r="20"/><circle cx="90" cy="45" r="20"/><circle cx="150" cy="45" r="20"/><circle cx="210" cy="45" r="20"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 2 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 2 · Los 7 síntomas</span><span>Después de los 50</span></div>
+  <p class="lead">Estos síntomas, conocidos en conjunto como "síntomas del tracto urinario inferior", rara vez aparecen de golpe. Se instalan poco a poco, casi sin que te des cuenta, hasta que un día asumes como "normal" algo que en realidad tiene solución.</p>
+  <p>Reconocerlos a tiempo te da una ventaja enorme: cuanto antes actúes sobre tus hábitos y consultes con tu médico, mejores serán los resultados. Vamos a verlos uno a uno, con calma.</p>
+
+  <h3>1. Levantarse varias veces por la noche (nicturia)</h3>
+  <div style="display:flex;gap:20px;align-items:flex-start;">
+    <div style="flex-shrink:0;">
+      <svg width="90" height="90" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="45" cy="45" r="42" fill="#eef6fb" stroke="#1b7a9e" stroke-width="3"/>
+        <path d="M58 28 a22 22 0 1 0 8 30 a18 18 0 0 1 -8 -30 z" fill="#0b4f6c"/>
+        <circle cx="34" cy="30" r="2.5" fill="#ffd27a"/><circle cx="28" cy="44" r="2" fill="#ffd27a"/>
+      </svg>
+    </div>
+    <p style="margin-top:0;">Despertarte dos, tres o más veces para orinar interrumpe el sueño profundo, ese que repara cuerpo y mente. El resultado es un cansancio que arrastras todo el día, peor humor y menos energía. Es uno de los síntomas que <strong>más afecta el bienestar</strong> y, a la vez, uno de los que mejor responde a cambios sencillos de hábitos (los verás en detalle en el Capítulo 6).</p>
+  </div>
+
+  <h3>2. Chorro urinario débil</h3>
+  <div style="display:flex;gap:20px;align-items:flex-start;">
+    <div style="flex-shrink:0;">
+      <svg width="90" height="90" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="45" cy="45" r="42" fill="#eef6fb" stroke="#1b7a9e" stroke-width="3"/>
+        <path d="M45 24 c-9 16 -14 24 -14 32 a14 14 0 0 0 28 0 c0 -8 -5 -16 -14 -32 z" fill="#3fa3c4"/>
+      </svg>
+    </div>
+    <p style="margin-top:0;">El flujo de orina pierde fuerza porque la próstata agrandada comprime la uretra. Muchos hombres lo describen como "ya no orino con la potencia de antes", o notan que el chorro se corta y vuelve a empezar. También puede costar <em>iniciar</em> la micción, teniendo que esperar unos segundos.</p>
+  </div>
+  <div class="page-num">Página <span>13</span></div>
+</div>
+
+<!-- ===== CAP 2 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 2 · Los 7 síntomas</span><span>Después de los 50</span></div>
+  <h3>3. Goteo después de orinar</h3>
+  <p>Esas gotas que escapan justo al terminar, manchando la ropa interior, son uno de los síntomas más molestos en el plano emocional. Ocurren porque queda orina retenida en la uretra que no se vació por completo. No es falta de higiene ni descuido: es un efecto directo del cambio en el vaciado.</p>
+
+  <h3>4. Sensación de vaciado incompleto</h3>
+  <p>Es la impresión persistente de que la vejiga "no se vació del todo" aunque acabes de orinar. Esto te empuja a ir al baño con más frecuencia y genera una incomodidad casi constante, además de interrumpir lo que estés haciendo una y otra vez.</p>
+
+  <h3>5. Urgencia urinaria</h3>
+  <p>Una necesidad repentina, intensa y difícil de aguantar de orinar. Puede generar verdadera ansiedad: estar siempre localizando el baño más cercano, evitar trayectos largos o, en algunos casos, pequeños escapes antes de llegar. Es uno de los síntomas que más limita la vida social.</p>
+
+  <h3>6. Dolor o molestias</h3>
+  <p>Ardor al orinar, molestia en la parte baja del abdomen o en la zona del periné. Es importante saber que el dolor <strong>no</strong> es típico de la HPB simple, así que siempre conviene comentarlo con el médico para descartar infecciones u otras causas que requieran tratamiento específico.</p>
+
+  <h3>7. Disminución de la calidad de vida</h3>
+  <p>Y este es, quizá, el más importante de todos. Cuando dejas de viajar, de dormir bien, de disfrutar de una comida con amigos o de salir tranquilo porque <em>siempre estás pendiente del baño</em>, la próstata ya está afectando tu vida. Y eso, por sí solo, es motivo más que suficiente para buscar soluciones. No tienes que "aguantarte".</p>
+
+  <div class="box box-alert">
+    <h4>Importante</h4>
+    <p style="margin:0;text-align:left;">Tener uno o varios de estos síntomas <strong>no significa</strong> que tengas algo grave. La mayoría se deben a la HPB benigna. Pero sí son la señal de tu cuerpo para tomar acción: ajustar hábitos, mejorar la alimentación y consultar con tu médico.</p>
+  </div>
+  <div class="page-num">Página <span>14</span></div>
+</div>
+
+<!-- ===== CAP 2 — PÁGINA 3 (autoevaluación) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 2 · Los 7 síntomas</span><span>Después de los 50</span></div>
+  <h3>Mini-autoevaluación: ¿cómo está tu próstata hoy?</h3>
+  <p>Responde con sinceridad. Marca cuántas veces, en la última semana, has notado cada situación. No es un diagnóstico —solo tu médico puede darlo— pero te ayudará a tomar conciencia y a tener una conversación más útil en tu próxima consulta.</p>
+  <table>
+    <tr><th style="width:60%;">En la última semana…</th><th>Casi nunca</th><th>A veces</th><th>Casi siempre</th></tr>
+    <tr><td>Me levanté de noche a orinar</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Sentí el chorro débil o entrecortado</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Tuve goteo al terminar</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Sentí que no vaciaba del todo</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Tuve urgencia difícil de aguantar</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Noté molestias o ardor</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Evité actividades por estar pendiente del baño</td><td>○</td><td>○</td><td>○</td></tr>
+  </table>
+  <div class="box box-info">
+    <h4>Cómo interpretar tus respuestas</h4>
+    <p style="margin:0;text-align:left;">Si la mayoría de tus marcas están en "casi nunca", vas bien: usa esta guía como prevención. Si se concentran en "a veces" o "casi siempre", es momento de aplicar los cambios de los próximos capítulos <strong>y</strong> de pedir cita con tu médico. Cuanto antes, mejor.</p>
+  </div>
+  <p style="font-style:italic;color:var(--gris-500);">Consejo: fotografía esta página o cópiala. La volverás a usar al final del plan de 30 días para comparar tu progreso.</p>
+  <div class="page-num">Página <span>15</span></div>
+</div>
+
+
+<!-- ========================= CAPÍTULO 3 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap3">
+  <div class="co-inner">
+    <div class="co-num">03</div>
+    <div class="co-tag">Capítulo tres</div>
+    <h1>Los alimentos que inflaman la próstata</h1>
+    <p class="co-desc">La inflamación crónica es el enemigo silencioso. Descubre qué hay en tu plato que podría estar empeorando tus síntomas.</p>
+    <div class="co-art">
+      <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="46" fill="none" stroke="#ffd27a" stroke-width="5"/>
+        <line x1="30" y1="30" x2="90" y2="90" stroke="#ffd27a" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 3 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 3 · Alimentos que inflaman</span><span>Después de los 50</span></div>
+  <p class="dropcap">La inflamación crónica de bajo grado es uno de los grandes enemigos silenciosos de la próstata. No duele, no se ve, pero día tras día va creando un ambiente interno que favorece la hinchazón de los tejidos y el empeoramiento de los síntomas urinarios. Y gran parte de esa inflamación nace, literalmente, en tu plato.</p>
+  <p>La buena noticia es que tú controlas lo que comes. Identificar a los "sospechosos habituales" es el primer paso para reducirlos. Estos son los cinco grupos a los que debes prestar más atención:</p>
+
+  <div class="grid">
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="#fde0e0"/><path d="M16 30 q11 -16 22 0" fill="none" stroke="#d64545" stroke-width="3"/><circle cx="27" cy="20" r="4" fill="#d64545"/></svg>
+      <h4>Azúcares</h4>
+      <p>Elevan la insulina y favorecen la inflamación.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="#fde0e0"/><rect x="20" y="14" width="14" height="26" rx="3" fill="#d64545"/></svg>
+      <h4>Alcohol</h4>
+      <p>Irrita la vejiga y aumenta la orina nocturna.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="#fde0e0"/><rect x="15" y="20" width="24" height="16" rx="3" fill="#d64545"/></svg>
+      <h4>Ultraprocesados</h4>
+      <p>Combinan grasa mala, azúcar, sal y aditivos.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="#fde0e0"/><path d="M18 36 q9 -22 18 0" fill="#d64545"/></svg>
+      <h4>Grasas inflamatorias</h4>
+      <p>Trans y exceso de saturadas en frituras.</p>
+    </div>
+  </div>
+  <div class="page-num">Página <span>16</span></div>
+</div>
+
+<!-- ===== CAP 3 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 3 · Alimentos que inflaman</span><span>Después de los 50</span></div>
+  <h3>Azúcares y harinas refinadas</h3>
+  <p>El exceso de azúcar y de harinas refinadas dispara los niveles de insulina y alimenta los procesos inflamatorios del cuerpo. Refrescos, bollería industrial, dulces, galletas y postres procesados son los principales culpables. Reducirlos no solo beneficia a tu próstata: notarás más energía estable a lo largo del día y un mejor control del peso.</p>
+
+  <h3>Alcohol</h3>
+  <p>El alcohol tiene un triple efecto negativo: irrita directamente la vejiga, actúa como diurético (te hace producir más orina) y altera el sueño. La combinación es perfecta para empeorar la nicturia y la urgencia. Una copa muy ocasional puede tolerarse, pero el consumo frecuente —incluso "moderado" según algunos— agrava casi todos los síntomas urinarios.</p>
+
+  <h3>Comidas ultraprocesadas</h3>
+  <p>Embutidos, snacks de paquete, comida rápida y platos precocinados suelen reunir lo peor de varios mundos: grasas de mala calidad, azúcares ocultos, exceso de sal y una larga lista de aditivos. Es, probablemente, la peor combinación posible para una próstata que quieres cuidar.</p>
+
+  <h3>Grasas inflamatorias</h3>
+  <p>Las grasas trans y el exceso de grasas saturadas —presentes en frituras, carnes muy grasas, margarinas industriales y repostería— promueven activamente la inflamación. La estrategia inteligente no es eliminar toda la grasa, sino <strong>cambiar el tipo</strong>: sustituirlas por grasas saludables como el aceite de oliva virgen extra, el aguacate o el pescado azul (lo verás en el próximo capítulo).</p>
+
+  <h3>Exceso de sal</h3>
+  <p>Demasiada sal aumenta la retención de líquidos y la frecuencia urinaria, además de elevar la presión arterial. Ojo con la sal "escondida": gran parte de la que consumimos no viene del salero, sino del pan, los quesos, las salsas, los embutidos y las conservas.</p>
+
+  <div class="box box-alert">
+    <h4>La regla práctica de oro</h4>
+    <p style="margin:0;text-align:left;">Si un alimento viene en un paquete con una lista larguísima de ingredientes que no reconoces ni sabes pronunciar, probablemente no le hace ningún favor a tu próstata. Cuanto más natural, simple y "de verdad" sea la comida, mejor.</p>
+  </div>
+  <div class="page-num">Página <span>17</span></div>
+</div>
+
+<!-- ===== CAP 3 — PÁGINA 3 (sustituciones) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 3 · Alimentos que inflaman</span><span>Después de los 50</span></div>
+  <h3>Cambios inteligentes: no se trata de sufrir</h3>
+  <p>Cuidar la próstata no significa renunciar al placer de comer. Significa hacer sustituciones inteligentes que, con el tiempo, ni siquiera echarás de menos. Aquí tienes una tabla práctica de intercambios fáciles:</p>
+  <table>
+    <tr><th>En lugar de…</th><th>Prueba con…</th></tr>
+    <tr><td>Refresco azucarado</td><td>Agua con rodajas de limón o pepino, o agua con gas natural</td></tr>
+    <tr><td>Bollería en el desayuno</td><td>Avena con fruta y un puñado de frutos secos</td></tr>
+    <tr><td>Snacks de paquete (papas fritas)</td><td>Semillas de calabaza naturales o un puñado de nueces</td></tr>
+    <tr><td>Embutidos procesados</td><td>Pechuga de pollo o pavo al horno, huevo cocido, hummus</td></tr>
+    <tr><td>Frituras</td><td>Alimentos al horno, a la plancha o al vapor</td></tr>
+    <tr><td>Postre industrial</td><td>Frutos rojos, yogur natural, una onza de chocolate negro</td></tr>
+    <tr><td>Sal de mesa en exceso</td><td>Hierbas, especias, ajo, limón, pimienta</td></tr>
+  </table>
+  <div class="box box-tip">
+    <h4>El truco del 80/20</h4>
+    <p style="margin:0;text-align:left;">No busques la perfección. Si el 80% de lo que comes es comida real y saludable, ese 20% restante de gustos ocasionales no arruinará tu progreso. La constancia vence a la perfección, siempre.</p>
+  </div>
+  <p>En el siguiente capítulo daremos la vuelta a la tortilla: descubrirás los alimentos que actúan a tu favor, protegiendo activamente tu próstata.</p>
+  <div class="page-num">Página <span>18</span></div>
+</div>
+
+<!-- ========================= CAPÍTULO 4 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap4">
+  <div class="co-inner">
+    <div class="co-num">04</div>
+    <div class="co-tag">Capítulo cuatro</div>
+    <h1>Los alimentos que ayudan a proteger la próstata</h1>
+    <p class="co-desc">Tu plato puede ser tu mejor aliado. Conoce los alimentos con compuestos protectores y cómo aprovecharlos al máximo.</p>
+    <div class="co-art">
+      <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 95 C30 78 22 56 22 42 a16 16 0 0 1 30 -8 a16 16 0 0 1 30 8 c0 14 -8 36 -22 53 z" fill="#ffd27a"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 4 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 4 · Alimentos que protegen</span><span>Después de los 50</span></div>
+  <p class="lead">Si el capítulo anterior fue la lista de los "villanos", este es el de los héroes. Estos alimentos contienen compuestos antioxidantes y antiinflamatorios que la ciencia asocia con una mejor salud prostática.</p>
+  <div class="grid">
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="27" cy="30" r="18" fill="#e53935"/><path d="M27 12 q6 4 0 10 q-6 -6 0 -10" fill="#2e9d63"/></svg>
+      <h4>Tomate</h4><p>Rico en licopeno, un potente antioxidante.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><ellipse cx="27" cy="30" rx="10" ry="16" fill="#2e9d63"/><ellipse cx="27" cy="30" rx="4" ry="9" fill="#7fd1a3"/></svg>
+      <h4>Semillas de calabaza</h4><p>Aportan zinc y grasas beneficiosas.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><path d="M10 27 q12 -12 28 0 q-12 12 -28 0z" fill="#3fa3c4"/><path d="M38 27 l10 -7 v14z" fill="#1b7a9e"/><circle cx="20" cy="27" r="2" fill="#fff"/></svg>
+      <h4>Pescado azul</h4><p>Omega 3 con efecto antiinflamatorio.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54"><circle cx="20" cy="30" r="9" fill="#2e9d63"/><circle cx="32" cy="26" r="9" fill="#1f6e44"/><circle cx="28" cy="36" r="8" fill="#7fd1a3"/></svg>
+      <h4>Vegetales verdes</h4><p>Crucíferas con compuestos protectores.</p>
+    </div>
+  </div>
+  <p>La clave no es tomar uno solo de forma milagrosa, sino <strong>combinarlos de manera habitual</strong> dentro de una alimentación equilibrada. Veámoslos en detalle.</p>
+  <div class="page-num">Página <span>19</span></div>
+</div>
+
+<!-- ===== CAP 4 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 4 · Alimentos que protegen</span><span>Después de los 50</span></div>
+  <h3>Tomate y licopeno</h3>
+  <p>El licopeno es un poderoso antioxidante que da al tomate su característico color rojo. Aquí va un dato que sorprende a muchos: el licopeno se absorbe <strong>mejor cuando el tomate está cocinado</strong> y acompañado de un poco de aceite de oliva. Por eso una buena salsa de tomate casera, un sofrito o el tomate asado son formas excelentes de aprovecharlo.</p>
+
+  <h3>Semillas de calabaza</h3>
+  <p>Pequeñas pero poderosas. Son ricas en zinc —un mineral muy ligado a la salud prostática— y en ácidos grasos beneficiosos. Un puñado al día, naturales y sin sal, es un snack práctico que puedes llevar a cualquier parte. Cómelas solas, sobre el yogur o en ensaladas.</p>
+
+  <h3>Pescados ricos en omega 3</h3>
+  <p>Salmón, sardinas, caballa, atún y trucha aportan grasas con un marcado efecto antiinflamatorio. Incluir pescado azul <strong>2 o 3 veces por semana</strong> es una de las mejores decisiones que puedes tomar, no solo por tu próstata, sino también por tu corazón y tu cerebro.</p>
+
+  <h3>Vegetales verdes y crucíferas</h3>
+  <p>Brócoli, coliflor, col rizada, coles de Bruselas y espinacas contienen compuestos vegetales protectores. La recomendación práctica es sencilla: procura que <strong>la mitad de tu plato</strong> sea vegetal en las comidas principales.</p>
+
+  <h3>Frutas antioxidantes</h3>
+  <p>Frutos rojos (arándanos, fresas, frambuesas), granada, uvas y cítricos aportan vitaminas y antioxidantes que ayudan a combatir la inflamación. Además, son el postre perfecto para reemplazar a los dulces procesados sin sentir que te privas de nada.</p>
+  <div class="page-num">Página <span>20</span></div>
+</div>
+
+<!-- ===== CAP 4 — PÁGINA 3 (el plato ideal) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 4 · Alimentos que protegen</span><span>Después de los 50</span></div>
+  <h3>El plato ideal para tu próstata</h3>
+  <p>Una imagen vale más que mil reglas. Visualiza tu plato dividido así en cada comida principal y tendrás casi todo resuelto sin necesidad de contar calorías:</p>
+  <div class="figure">
+    <svg width="360" height="360" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" aria-label="El plato ideal dividido en porciones">
+      <circle cx="180" cy="180" r="150" fill="#fff" stroke="#9bb3c0" stroke-width="6"/>
+      <!-- mitad vegetales -->
+      <path d="M180 30 A150 150 0 0 0 180 330 Z" fill="#7fd1a3"/>
+      <!-- cuarto proteína -->
+      <path d="M180 180 L180 30 A150 150 0 0 1 330 180 Z" fill="#3fa3c4"/>
+      <!-- cuarto cereales -->
+      <path d="M180 180 L330 180 A150 150 0 0 1 180 330 Z" fill="#f6b94a"/>
+      <circle cx="180" cy="180" r="150" fill="none" stroke="#06384d" stroke-width="3"/>
+      <text x="100" y="180" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#06384d" font-weight="700">Vegetales</text>
+      <text x="100" y="200" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#06384d">(la mitad)</text>
+      <text x="245" y="120" text-anchor="middle" font-family="Segoe UI,Arial" font-size="14" fill="#fff" font-weight="700">Proteína</text>
+      <text x="245" y="250" text-anchor="middle" font-family="Segoe UI,Arial" font-size="14" fill="#06384d" font-weight="700">Cereales</text>
+    </svg>
+    <div class="figcaption">Figura 3. La regla del plato: mitad vegetales, un cuarto proteína saludable, un cuarto cereal integral.</div>
+  </div>
+  <ul class="check">
+    <li><strong>Mitad del plato:</strong> vegetales y verduras de colores variados.</li>
+    <li><strong>Un cuarto:</strong> proteína saludable (pescado azul, legumbres, pollo, huevo).</li>
+    <li><strong>Un cuarto:</strong> cereales integrales (arroz integral, quinoa, avena).</li>
+    <li><strong>La grasa buena:</strong> un chorrito de aceite de oliva virgen extra.</li>
+    <li><strong>La bebida:</strong> agua, repartida durante el día (ver Capítulo 6).</li>
+  </ul>
+  <div class="page-num">Página <span>21</span></div>
+</div>
+
+
+<!-- ========================= CAPÍTULO 5 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap5">
+  <div class="co-inner">
+    <div class="co-num">05</div>
+    <div class="co-tag">Capítulo cinco</div>
+    <h1>La verdad sobre la Tamsulosina</h1>
+    <p class="co-desc">Qué hace realmente este medicamento, sus beneficios, sus efectos secundarios y los errores que debes evitar.</p>
+    <div class="co-art">
+      <svg width="160" height="90" viewBox="0 0 160 90" xmlns="http://www.w3.org/2000/svg">
+        <rect x="30" y="30" width="100" height="34" rx="17" fill="#ffd27a"/>
+        <rect x="30" y="30" width="50" height="34" rx="17" fill="#e08a17"/>
+        <line x1="80" y1="30" x2="80" y2="64" stroke="#06384d" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 5 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 5 · La verdad sobre la Tamsulosina</span><span>Después de los 50</span></div>
+  <div class="disclaimer">
+    <strong>Antes de leer este capítulo:</strong> esta información es exclusivamente educativa. No inicies, cambies ni suspendas la tamsulosina —ni ningún otro medicamento— sin la indicación expresa de tu médico. Cada caso es único.
+  </div>
+  <h3>¿Para qué sirve?</h3>
+  <p class="dropcap">La tamsulosina es uno de los medicamentos más recetados para los síntomas de la próstata agrandada. Pertenece a un grupo de fármacos llamados <strong>alfabloqueantes</strong>. Su función es elegante en su sencillez: <em>relaja</em> los músculos de la próstata y del cuello de la vejiga.</p>
+  <p>Al relajar esa zona, el conducto por el que sale la orina se "afloja", y la orina fluye con mayor facilidad. Por eso muchos hombres notan, en cuestión de días o pocas semanas, que orinan con más fuerza, con menos esfuerzo y con menor sensación de urgencia.</p>
+  <div class="box box-info">
+    <h4>Un matiz fundamental</h4>
+    <p style="margin:0;text-align:left;">La tamsulosina <strong>no reduce el tamaño</strong> de la próstata ni "cura" la HPB. Lo que hace es relajar la musculatura para aliviar los síntomas. Es un alivio muy valioso, pero es importante entender qué hace y qué no hace.</p>
+  </div>
+  <h3>Beneficios principales</h3>
+  <ul class="check">
+    <li>Mejora el flujo urinario y reduce la sensación de obstrucción.</li>
+    <li>Disminuye la urgencia y la frecuencia en muchos pacientes.</li>
+    <li>Suele empezar a actuar con relativa rapidez (días o pocas semanas).</li>
+    <li>Facilita el vaciado de la vejiga, reduciendo la sensación de "no terminar".</li>
+  </ul>
+  <div class="page-num">Página <span>22</span></div>
+</div>
+
+<!-- ===== CAP 5 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 5 · La verdad sobre la Tamsulosina</span><span>Después de los 50</span></div>
+  <h3>Posibles efectos secundarios</h3>
+  <p>Como todo medicamento, la tamsulosina puede producir efectos no deseados. No todos los hombres los experimentan, pero conviene conocerlos para reconocerlos y comentarlos con tu médico:</p>
+  <ul>
+    <li><strong>Mareo o sensación de desvanecimiento</strong>, sobre todo al ponerse de pie de forma brusca (puede bajar ligeramente la presión arterial).</li>
+    <li><strong>Congestión nasal.</strong></li>
+    <li><strong>Cambios en la eyaculación</strong> (uno de los efectos más frecuentes y que más conviene conocer de antemano).</li>
+    <li>Cansancio, somnolencia o dolor de cabeza.</li>
+    <li>En cirugía de cataratas, puede influir en el comportamiento del iris. Por eso, <strong>si te van a operar de la vista, avisa a tu oftalmólogo de que tomas tamsulosina</strong>, aunque la hayas dejado.</li>
+  </ul>
+
+  <h3>Errores frecuentes que debes evitar</h3>
+  <div class="box box-alert">
+    <ul style="margin:0;">
+      <li>Suspenderla por tu cuenta apenas te sientas mejor.</li>
+      <li>Levantarte de golpe de la cama o del sofá (hazlo despacio para evitar mareos).</li>
+      <li>Combinarla con otros fármacos —incluidos los de la disfunción eréctil o para la presión— sin avisar al médico.</li>
+      <li>Pensar que "cura" la próstata: alivia síntomas, no reduce el tamaño.</li>
+      <li>Olvidar mencionarla antes de una cirugía ocular.</li>
+      <li>Tomarla a horas distintas cada día: la constancia importa.</li>
+    </ul>
+  </div>
+  <div class="page-num">Página <span>23</span></div>
+</div>
+
+<!-- ===== CAP 5 — PÁGINA 3 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 5 · La verdad sobre la Tamsulosina</span><span>Después de los 50</span></div>
+  <h3>Lo que debes consultar con tu médico</h3>
+  <p>La tamsulosina puede ser una gran aliada cuando se usa bien y bajo supervisión. Lleva estas preguntas a tu próxima consulta para sacarle el máximo partido con seguridad:</p>
+  <table>
+    <tr><th>Tema</th><th>Pregunta útil para tu médico</th></tr>
+    <tr><td>Dosis y horario</td><td>¿Cuál es la dosis adecuada para mi caso y a qué hora me conviene tomarla?</td></tr>
+    <tr><td>Interacciones</td><td>¿Puede interferir con mis otros medicamentos o con mi presión arterial?</td></tr>
+    <tr><td>Efectos molestos</td><td>¿Qué hago si tengo mareos o cambios que me incomodan?</td></tr>
+    <tr><td>Alternativas</td><td>¿Existen otras opciones (otros fármacos, combinaciones o medidas no farmacológicas)?</td></tr>
+    <tr><td>Duración</td><td>¿Por cuánto tiempo necesitaré tomarla? ¿Se revisará periódicamente?</td></tr>
+  </table>
+  <div class="box box-tip">
+    <h4>Recuerda siempre</h4>
+    <p style="margin:0;text-align:left;">Los medicamentos y los cambios de estilo de vida <strong>no son rivales: son aliados</strong>. La mejor estrategia suele combinar el tratamiento que indique tu médico con la alimentación, la hidratación y los hábitos que aprendes en esta guía. Juntos, los resultados son mucho mejores.</p>
+  </div>
+  <p class="lead" style="margin-top:30px;">Ahora que entiendes el papel de la medicación, pasemos a una de las quejas que más afecta el día a día: las noches interrumpidas. El próximo capítulo está dedicado por completo a ayudarte a dormir mejor.</p>
+  <div class="page-num">Página <span>24</span></div>
+</div>
+
+<!-- ========================= CAPÍTULO 6 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap6">
+  <div class="co-inner">
+    <div class="co-num">06</div>
+    <div class="co-tag">Capítulo seis</div>
+    <h1>Cómo dormir toda la noche sin levantarte constantemente</h1>
+    <p class="co-desc">La nicturia es el síntoma más agotador, y también uno de los que mejor responde a cambios sencillos. Recupera tu descanso.</p>
+    <div class="co-art">
+      <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M78 30 a34 34 0 1 0 14 50 a28 28 0 0 1 -14 -50z" fill="#ffd27a"/>
+        <circle cx="46" cy="36" r="3" fill="#ffd27a"/><circle cx="36" cy="56" r="2.5" fill="#ffd27a"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 6 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 6 · Dormir toda la noche</span><span>Después de los 50</span></div>
+  <p class="dropcap">De todos los síntomas urinarios, la nicturia —levantarse a orinar de noche— es probablemente el más desgastante. No solo interrumpe el sueño: roba la energía del día siguiente, afecta el humor, la concentración e incluso la salud cardiovascular a largo plazo. La buena noticia, que repetiremos sin cansancio, es que <strong>responde muy bien a cambios sencillos de hábitos</strong>.</p>
+  <h3>Hábitos nocturnos que marcan la diferencia</h3>
+  <ul>
+    <li>Evita el <strong>alcohol y la cafeína por la tarde-noche</strong>: ambos irritan la vejiga y aumentan la producción de orina justo cuando quieres descansar.</li>
+    <li>Orina siempre <strong>justo antes de acostarte</strong>, sin prisa, intentando vaciar bien la vejiga. Tómate tu tiempo.</li>
+    <li>Si se te hinchan las piernas o los tobillos, prueba a <strong>elevarlas un rato por la tarde</strong>: ayuda a que ese líquido se elimine antes de la hora de dormir, y no a media noche.</li>
+    <li>Reduce la sal en la cena: la sal retiene líquidos que tu cuerpo querrá eliminar más tarde.</li>
+  </ul>
+  <h3>Hidratación inteligente: la clave no es beber menos</h3>
+  <p>Este es uno de los errores más comunes: muchos hombres dejan de beber agua para no levantarse de noche. Es un error que puede empeorar la irritación de la vejiga. La estrategia correcta no es beber <em>menos</em>, sino <strong>repartir mejor</strong> los líquidos: hidrátate bien durante el día y reduce la ingesta en las 2-3 horas previas a acostarte.</p>
+  <div class="page-num">Página <span>25</span></div>
+</div>
+
+<!-- ===== CAP 6 — PÁGINA 2 (horarios) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 6 · Dormir toda la noche</span><span>Después de los 50</span></div>
+  <h3>Tu mapa de hidratación a lo largo del día</h3>
+  <p>Visualiza tus líquidos como una curva: alta por la mañana, moderada por la tarde y mínima al anochecer. Esta tabla te servirá de guía:</p>
+  <table>
+    <tr><th>Momento del día</th><th>Qué hacer</th></tr>
+    <tr><td><strong>Mañana y mediodía</strong></td><td>Bebe la mayor parte de tus líquidos. Es el mejor momento para hidratarte.</td></tr>
+    <tr><td><strong>Tarde</strong></td><td>Hidratación moderada. Evita café, té con cafeína y alcohol.</td></tr>
+    <tr><td><strong>2-3 horas antes de dormir</strong></td><td>Reduce los líquidos al mínimo imprescindible.</td></tr>
+    <tr><td><strong>Justo antes de acostarte</strong></td><td>Ve al baño y vacía bien la vejiga, sin prisa.</td></tr>
+  </table>
+  <div class="figure">
+    <svg width="500" height="180" viewBox="0 0 500 180" xmlns="http://www.w3.org/2000/svg" aria-label="Curva de hidratación durante el día">
+      <rect x="0" y="0" width="500" height="180" fill="#f7fafc" rx="12"/>
+      <line x1="50" y1="140" x2="470" y2="140" stroke="#9bb3c0" stroke-width="2"/>
+      <path d="M60 60 C150 50 180 70 250 95 C330 124 400 132 460 134" fill="none" stroke="#1b7a9e" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="60" cy="60" r="6" fill="#2e9d63"/><circle cx="250" cy="95" r="6" fill="#e08a17"/><circle cx="460" cy="134" r="6" fill="#d64545"/>
+      <g font-family="Segoe UI,Arial" font-size="12" fill="#0b4f6c" text-anchor="middle">
+        <text x="60" y="160">Mañana</text><text x="250" y="160">Tarde</text><text x="460" y="160">Noche</text>
+      </g>
+    </svg>
+    <div class="figcaption">Figura 4. Reparte la mayor parte de tus líquidos en la primera mitad del día.</div>
+  </div>
+  <div class="page-num">Página <span>26</span></div>
+</div>
+
+<!-- ===== CAP 6 — PÁGINA 3 (estrategias) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 6 · Dormir toda la noche</span><span>Después de los 50</span></div>
+  <h3>Estrategias prácticas para un mejor descanso</h3>
+  <div class="box box-tip">
+    <ul style="margin:0;">
+      <li><strong>Rutina regular:</strong> acuéstate y levántate a la misma hora, también los fines de semana.</li>
+      <li><strong>Luz tenue de noche:</strong> si te despiertas, evita encender luces brillantes o mirar el móvil; así te volverás a dormir más rápido.</li>
+      <li><strong>Cena ligera y temprana:</strong> sin exceso de sal ni de líquidos.</li>
+      <li><strong>Muévete durante el día:</strong> la actividad física regular mejora tanto el sueño como la circulación, ayudando a eliminar líquidos a su debido tiempo.</li>
+      <li><strong>Habla con tu médico</strong> sobre el horario de tus medicamentos: algunos diuréticos, por ejemplo, pueden ajustarse para que no actúen de noche.</li>
+      <li><strong>Dormitorio fresco y oscuro:</strong> un buen ambiente facilita volver a conciliar el sueño tras un despertar.</li>
+    </ul>
+  </div>
+  <div class="box box-quote">"Una buena noche de sueño no es un lujo: es una de las medicinas más poderosas y gratuitas que existen."</div>
+  <h3>Qué esperar</h3>
+  <p>Los cambios de hábitos no actúan de un día para otro, pero con constancia muchos hombres notan mejoría en pocas semanas. Lleva tu registro de despertares nocturnos (lo empezaste en el Capítulo 1) y compáralo al cabo de un mes: ver el número bajar es una de las motivaciones más poderosas para seguir.</p>
+  <div class="page-num">Página <span>27</span></div>
+</div>
+
+
+<!-- ========================= CAPÍTULO 7 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap7">
+  <div class="co-inner">
+    <div class="co-num">07</div>
+    <div class="co-tag">Capítulo siete</div>
+    <h1>Señales de alerta que podrían indicar cáncer de próstata</h1>
+    <p class="co-desc">Información para empoderarte, no para asustarte. Conoce los factores de riesgo, las señales y los exámenes que salvan vidas.</p>
+    <div class="co-art">
+      <svg width="110" height="120" viewBox="0 0 110 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M55 12 l40 14 v34 c0 33 -22 52 -40 60 c-18 -8 -40 -27 -40 -60 v-34z" fill="#ffd27a"/>
+        <path d="M40 60 l10 12 l22 -26" fill="none" stroke="#06384d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 7 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 7 · Señales de alerta</span><span>Después de los 50</span></div>
+  <div class="disclaimer">
+    Este capítulo busca <strong>informarte, no asustarte</strong>. La inmensa mayoría de los síntomas urinarios se deben a causas benignas. Pero conocer las señales de alarma y los exámenes preventivos te da algo muy valioso: el poder de detectar cualquier problema a tiempo. Ante la duda, consulta siempre.
+  </div>
+  <h3>Factores de riesgo: ¿quién debe estar más atento?</h3>
+  <p>Ciertos factores aumentan la probabilidad de desarrollar cáncer de próstata. Tenerlos <strong>no</strong> significa que vayas a enfermar, pero sí que conviene ser más constante con los chequeos:</p>
+  <div class="grid">
+    <div class="card"><h4>Edad</h4><p>El riesgo aumenta de forma notable a partir de los 50 años.</p></div>
+    <div class="card"><h4>Antecedentes familiares</h4><p>Padre o hermanos que hayan tenido cáncer de próstata.</p></div>
+    <div class="card"><h4>Origen étnico</h4><p>Mayor frecuencia en hombres de ascendencia africana.</p></div>
+    <div class="card"><h4>Estilo de vida</h4><p>Dieta muy rica en grasas, obesidad y sedentarismo pueden influir.</p></div>
+  </div>
+  <p>De estos cuatro factores, hay dos que no puedes cambiar (la edad y la genética), pero <strong>dos que sí están en tus manos</strong>: la alimentación y la actividad física. Justo lo que esta guía te ayuda a mejorar.</p>
+  <div class="page-num">Página <span>28</span></div>
+</div>
+
+<!-- ===== CAP 7 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 7 · Señales de alerta</span><span>Después de los 50</span></div>
+  <h3>Síntomas que requieren atención médica</h3>
+  <p>Recuerda: estos síntomas no significan automáticamente cáncer, pero sí justifican una evaluación médica cuanto antes. No los ignores ni los normalices:</p>
+  <div class="box box-alert">
+    <ul style="margin:0;">
+      <li>Sangre en la orina o en el semen.</li>
+      <li>Dificultad importante o creciente para orinar.</li>
+      <li>Dolor en la cadera, la espalda o la pelvis que no tiene explicación.</li>
+      <li>Pérdida de peso sin causa aparente y cansancio extremo.</li>
+      <li>Cambios urinarios que empeoran de forma rápida.</li>
+    </ul>
+  </div>
+  <h3>Exámenes preventivos: tus mejores aliados</h3>
+  <p>La detección temprana es, en el cáncer de próstata, uno de los factores más determinantes. Los dos pilares del chequeo prostático son:</p>
+  <table>
+    <tr><th>Examen</th><th>En qué consiste</th></tr>
+    <tr><td><strong>Análisis de PSA</strong></td><td>Un sencillo análisis de sangre que mide una proteína producida por la próstata.</td></tr>
+    <tr><td><strong>Tacto rectal</strong></td><td>Una breve exploración que permite al médico valorar el tamaño y la textura de la glándula.</td></tr>
+  </table>
+  <p>La frecuencia ideal de estos chequeos depende de tu edad y de tus factores de riesgo. No existe una única respuesta para todos: <strong>tu médico te indicará cada cuánto conviene hacerlos</strong> en tu caso particular.</p>
+  <div class="page-num">Página <span>29</span></div>
+</div>
+
+<!-- ===== CAP 7 — PÁGINA 3 (PSA) ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 7 · Señales de alerta</span><span>Después de los 50</span></div>
+  <h3>El PSA explicado de forma sencilla</h3>
+  <p>Las siglas PSA significan <strong>Antígeno Prostático Específico</strong>. Es una sustancia que produce la próstata y que puede medirse con un simple análisis de sangre. Es una herramienta muy útil, pero también muy malinterpretada, así que conviene entenderla bien.</p>
+  <div class="box box-info">
+    <h4>Lo más importante que debes saber del PSA</h4>
+    <p style="margin:0;text-align:left;">Un valor de PSA elevado <strong>no significa automáticamente cáncer</strong>. El PSA también sube por causas totalmente benignas: la propia HPB, infecciones de orina o de próstata, haber montado en bicicleta, o haber tenido relaciones sexuales recientes, entre otras.</p>
+  </div>
+  <p>Por eso, más que un único valor aislado, lo que realmente orienta al médico es la <strong>tendencia</strong>: cómo evoluciona tu PSA a lo largo del tiempo, junto con el contexto de tu edad, tu historia y el resto de la exploración. Un solo número fuera de contexto puede generar angustia innecesaria o, al revés, una falsa tranquilidad.</p>
+  <div class="figure">
+    <svg width="500" height="170" viewBox="0 0 500 170" xmlns="http://www.w3.org/2000/svg" aria-label="Ejemplo de seguimiento del PSA en el tiempo">
+      <rect x="0" y="0" width="500" height="170" fill="#f7fafc" rx="12"/>
+      <text x="250" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#06384d" font-weight="700">Lo que importa es la tendencia, no un solo dato</text>
+      <line x1="50" y1="130" x2="470" y2="130" stroke="#9bb3c0" stroke-width="2"/>
+      <polyline points="70,110 170,104 270,108 370,100 460,96" fill="none" stroke="#2e9d63" stroke-width="4"/>
+      <g fill="#2e9d63"><circle cx="70" cy="110" r="5"/><circle cx="170" cy="104" r="5"/><circle cx="270" cy="108" r="5"/><circle cx="370" cy="100" r="5"/><circle cx="460" cy="96" r="5"/></g>
+      <text x="250" y="155" text-anchor="middle" font-family="Segoe UI,Arial" font-size="11" fill="#0b4f6c">Controles a lo largo de los años (ejemplo orientativo)</text>
+    </svg>
+    <div class="figcaption">Figura 5. El médico interpreta la evolución del PSA en el tiempo, no un valor suelto.</div>
+  </div>
+  <div class="box box-tip">
+    <h4>Tu acción</h4>
+    <p style="margin:0;text-align:left;">Si tienes más de 50 años (o más de 45 con antecedentes familiares) y aún no te has hecho un control, agenda una cita. Hacerlo es un acto de responsabilidad contigo mismo y con quienes te quieren.</p>
+  </div>
+  <div class="page-num">Página <span>30</span></div>
+</div>
+
+<!-- ========================= CAPÍTULO 8 — OPENER ========================= -->
+<div class="page chapter-opener" id="cap8">
+  <div class="co-inner">
+    <div class="co-num">08</div>
+    <div class="co-tag">Capítulo ocho</div>
+    <h1>Plan de 30 días para mejorar tu salud prostática</h1>
+    <p class="co-desc">Todo lo aprendido, convertido en un plan semana a semana, simple y realista. Aquí empieza tu transformación.</p>
+    <div class="co-art">
+      <svg width="130" height="120" viewBox="0 0 130 120" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="26" width="90" height="78" rx="8" fill="none" stroke="#ffd27a" stroke-width="4"/>
+        <line x1="20" y1="46" x2="110" y2="46" stroke="#ffd27a" stroke-width="4"/>
+        <line x1="40" y1="18" x2="40" y2="34" stroke="#ffd27a" stroke-width="4" stroke-linecap="round"/>
+        <line x1="90" y1="18" x2="90" y2="34" stroke="#ffd27a" stroke-width="4" stroke-linecap="round"/>
+        <path d="M48 74 l10 12 l24 -28" fill="none" stroke="#2e9d63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CAP 8 — PÁGINA 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 8 · Plan de 30 días</span><span>Después de los 50</span></div>
+  <p class="lead">Aquí está el corazón práctico de la guía. Un plan progresivo, semana a semana, diseñado para construir hábitos sostenibles sin agobios ni cambios drásticos. La clave no es la perfección: es la constancia.</p>
+  <p>Cada semana añade una capa nueva sin abandonar lo anterior. Al llegar al día 30, no habrás hecho una "dieta temporal", sino que habrás construido un nuevo estilo de vida.</p>
+
+  <div class="box box-info">
+    <h4>Semana 1 — Reducir la inflamación</h4>
+    <ul class="check" style="margin-bottom:0;">
+      <li>Elimina los refrescos y bebidas azucaradas.</li>
+      <li>Reduce a la mitad los ultraprocesados y las frituras.</li>
+      <li>Cambia un postre dulce al día por una pieza de fruta.</li>
+      <li>Usa aceite de oliva virgen extra como tu grasa principal.</li>
+      <li>Empieza a caminar 20-30 minutos al día.</li>
+    </ul>
+  </div>
+  <div class="box box-info">
+    <h4>Semana 2 — Mejorar los hábitos urinarios</h4>
+    <ul class="check" style="margin-bottom:0;">
+      <li>Reparte el agua: más por la mañana, menos por la noche.</li>
+      <li>Corta la cafeína y el alcohol por la tarde.</li>
+      <li>Orina sin prisa y vacía bien la vejiga, sobre todo antes de dormir.</li>
+      <li>Reduce la sal en la cena.</li>
+      <li>Anota cuántas veces te levantas por la noche.</li>
+    </ul>
+  </div>
+  <div class="page-num">Página <span>31</span></div>
+</div>
+
+<!-- ===== CAP 8 — PÁGINA 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Capítulo 8 · Plan de 30 días</span><span>Después de los 50</span></div>
+  <div class="box box-info">
+    <h4>Semana 3 — Alimentación protectora</h4>
+    <ul class="check" style="margin-bottom:0;">
+      <li>Incluye tomate cocinado (con aceite de oliva) varias veces por semana.</li>
+      <li>Come pescado azul 2-3 veces por semana.</li>
+      <li>Toma un puñado diario de semillas de calabaza naturales.</li>
+      <li>Llena la mitad de tu plato con vegetales de colores.</li>
+      <li>Añade frutos rojos o cítricos como antioxidantes diarios.</li>
+    </ul>
+  </div>
+  <div class="box box-info">
+    <h4>Semana 4 — Consolidación y prevención</h4>
+    <ul class="check" style="margin-bottom:0;">
+      <li>Mantén todos los hábitos de las semanas anteriores.</li>
+      <li>Sube el ejercicio a 30-40 minutos la mayoría de los días.</li>
+      <li>Revisa tu registro nocturno y compáralo con la Semana 2.</li>
+      <li>Agenda una consulta médica para revisión y, si procede, PSA.</li>
+      <li>Prepara tu checklist de síntomas (Bono 3) para llevarlo al médico.</li>
+    </ul>
+  </div>
+  <h3>Tu progreso, semana a semana</h3>
+  <div class="figure">
+    <svg width="500" height="180" viewBox="0 0 500 180" xmlns="http://www.w3.org/2000/svg" aria-label="Progreso del bienestar a lo largo de 4 semanas">
+      <rect x="0" y="0" width="500" height="180" fill="#f7fafc" rx="12"/>
+      <line x1="50" y1="140" x2="470" y2="140" stroke="#9bb3c0" stroke-width="2"/>
+      <g font-family="Segoe UI,Arial" font-size="12" fill="#0b4f6c" text-anchor="middle">
+        <rect x="80" y="100" width="50" height="40" rx="5" fill="#7fd1a3"/><text x="105" y="158">Sem 1</text>
+        <rect x="180" y="80" width="50" height="60" rx="5" fill="#3fa3c4"/><text x="205" y="158">Sem 2</text>
+        <rect x="280" y="58" width="50" height="82" rx="5" fill="#1b7a9e"/><text x="305" y="158">Sem 3</text>
+        <rect x="380" y="38" width="50" height="102" rx="5" fill="#1f6e44"/><text x="405" y="158">Sem 4</text>
+      </g>
+      <text x="250" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#06384d" font-weight="700">Bienestar acumulado con la constancia</text>
+    </svg>
+    <div class="figcaption">Figura 6. Cada semana suma. El bienestar se construye por acumulación de pequeños hábitos.</div>
+  </div>
+  <div class="box box-tip">
+    <h4>Al terminar los 30 días</h4>
+    <p style="margin:0;text-align:left;">No vuelvas atrás: mantén lo aprendido. Estos cambios no son temporales, son tu nueva forma de vivir. Protegen tu próstata, tu corazón y tu energía a la vez.</p>
+  </div>
+  <div class="page-num">Página <span>32</span></div>
+</div>
+
+
+<!-- ========================= SEPARADOR BONOS ========================= -->
+<div class="page chapter-opener">
+  <div class="co-inner">
+    <div class="co-tag">Material exclusivo</div>
+    <h1>Tus 3 Bonos de Regalo</h1>
+    <p class="co-desc">Herramientas prácticas para llevar todo lo aprendido del papel a tu vida real, desde hoy mismo.</p>
+    <div class="co-art">
+      <svg width="240" height="100" viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#ffd27a" stroke-width="4">
+          <rect x="20" y="30" width="56" height="44" rx="6"/><rect x="92" y="30" width="56" height="44" rx="6"/><rect x="164" y="30" width="56" height="44" rx="6"/>
+        </g>
+        <g fill="#ffd27a" font-family="Georgia,serif" font-size="22" text-anchor="middle" font-weight="700">
+          <text x="48" y="60">1</text><text x="120" y="60">2</text><text x="192" y="60">3</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BONO 1 ===== -->
+<div class="page">
+  <div class="running-head"><span>Bono 1 · Lista de compras</span><span>Después de los 50</span></div>
+  <span class="bonus-tag">Bono #1</span>
+  <h2 class="section-title">Lista de compras para una próstata saludable</h2>
+  <p>Lleva esta lista al supermercado (o foto en el móvil) y llena tu despensa de aliados. Prioriza siempre los alimentos frescos y de temporada.</p>
+  <table>
+    <tr><th style="width:28%;">Categoría</th><th>Pon en el carrito</th></tr>
+    <tr><td><strong>Verduras</strong></td><td>Brócoli, coliflor, espinacas, col rizada, tomate, zanahoria, calabacín, cebolla, ajo.</td></tr>
+    <tr><td><strong>Frutas</strong></td><td>Frutos rojos, granada, naranja, uvas, manzana, kiwi, sandía.</td></tr>
+    <tr><td><strong>Proteínas</strong></td><td>Salmón, sardinas, caballa, atún, trucha, pollo, pavo, huevos, legumbres.</td></tr>
+    <tr><td><strong>Grasas buenas</strong></td><td>Aceite de oliva virgen extra, aguacate, nueces, almendras.</td></tr>
+    <tr><td><strong>Semillas</strong></td><td>Semillas de calabaza, lino, chía, girasol (naturales, sin sal).</td></tr>
+    <tr><td><strong>Cereales integrales</strong></td><td>Avena, arroz integral, pan 100% integral, quinoa.</td></tr>
+    <tr><td><strong>Bebidas</strong></td><td>Agua, infusiones sin cafeína, té verde con moderación.</td></tr>
+    <tr><td style="color:#b03030;"><strong>Evita / limita</strong></td><td>Refrescos, bollería, embutidos, frituras, exceso de sal y alcohol.</td></tr>
+  </table>
+  <div class="box box-tip">
+    <h4>Truco del supermercado</h4>
+    <p style="margin:0;text-align:left;">Compra sobre todo en el "perímetro" de la tienda, donde están los productos frescos (verduras, pescado, fruta). Los pasillos centrales suelen concentrar los ultraprocesados. Y nunca vayas a comprar con hambre.</p>
+  </div>
+  <div class="page-num">Página <span>33</span></div>
+</div>
+
+<!-- ===== BONO 2 ===== -->
+<div class="page">
+  <div class="running-head"><span>Bono 2 · Menú de 7 días</span><span>Después de los 50</span></div>
+  <span class="bonus-tag">Bono #2</span>
+  <h2 class="section-title">Menú de 7 días para hombres mayores de 50</h2>
+  <p style="font-style:italic;color:var(--gris-500);">Ejemplo orientativo. Ajusta las cantidades a tus necesidades y consulta a tu médico o a un nutricionista si tienes condiciones especiales (diabetes, hipertensión, etc.).</p>
+  <table style="font-size:13.5px;">
+    <tr><th>Día</th><th>Desayuno</th><th>Comida</th><th>Cena</th></tr>
+    <tr><td><strong>Lun</strong></td><td>Avena con frutos rojos y nueces</td><td>Salmón al horno con brócoli</td><td>Crema de calabacín y huevo cocido</td></tr>
+    <tr><td><strong>Mar</strong></td><td>Yogur natural, semillas de calabaza y fruta</td><td>Lentejas con verduras</td><td>Ensalada de tomate, atún y aguacate</td></tr>
+    <tr><td><strong>Mié</strong></td><td>Tostada integral con aguacate y tomate</td><td>Pollo a la plancha con ensalada</td><td>Sopa de verduras y sardinas</td></tr>
+    <tr><td><strong>Jue</strong></td><td>Avena con manzana y canela</td><td>Quinoa con verduras salteadas</td><td>Tortilla de espinacas y ensalada</td></tr>
+    <tr><td><strong>Vie</strong></td><td>Yogur con kiwi y semillas de lino</td><td>Caballa al horno con arroz integral</td><td>Crema de brócoli y queso fresco</td></tr>
+    <tr><td><strong>Sáb</strong></td><td>Huevos revueltos y fruta</td><td>Garbanzos con espinacas</td><td>Ensalada templada de pollo y vegetales</td></tr>
+    <tr><td><strong>Dom</strong></td><td>Tostada integral con tomate y AOVE</td><td>Pescado al horno con verduras asadas</td><td>Sopa ligera y fruta de postre</td></tr>
+  </table>
+  <div class="box box-tip">
+    <h4>Consejos de oro para el menú</h4>
+    <ul style="margin:0;">
+      <li>Bebe agua repartida durante el día, menos por la noche.</li>
+      <li>Usa el tomate cocinado con aceite de oliva siempre que puedas (mejor absorción del licopeno).</li>
+      <li>Cocina al horno, plancha o vapor; evita las frituras.</li>
+      <li>Deja el postre dulce para ocasiones; la fruta es tu postre diario.</li>
+    </ul>
+  </div>
+  <div class="page-num">Página <span>34</span></div>
+</div>
+
+<!-- ===== BONO 3 ===== -->
+<div class="page">
+  <div class="running-head"><span>Bono 3 · Checklist de seguimiento</span><span>Después de los 50</span></div>
+  <span class="bonus-tag">Bono #3</span>
+  <h2 class="section-title">Checklist de síntomas para seguimiento personal</h2>
+  <p>Imprime esta página y registra tus síntomas cada semana durante el plan de 30 días. Llévala a tu médico: le dará una visión clara de tu evolución de un solo vistazo.</p>
+  <table>
+    <tr><th>Indicador</th><th>Sem. 1</th><th>Sem. 2</th><th>Sem. 3</th><th>Sem. 4</th></tr>
+    <tr><td>Veces que me levanto por la noche</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Chorro débil (sí / no)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Goteo al terminar (sí / no)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Sensación de vaciado incompleto (sí / no)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Urgencia urinaria (sí / no)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dolor o molestias (sí / no)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Calidad de vida (1 a 10)</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Minutos de ejercicio al día</td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="box box-alert">
+    <h4>Acude al médico sin esperar si aparece:</h4>
+    <p style="margin:0;text-align:left;">Sangre en orina o semen · imposibilidad de orinar · fiebre con dolor al orinar · dolor de huesos o pérdida de peso sin causa.</p>
+  </div>
+  <div class="page-num">Página <span>35</span></div>
+</div>
+
+<!-- ===== CONCLUSIÓN ===== -->
+<div class="page">
+  <div class="running-head"><span>Conclusión</span><span>Después de los 50</span></div>
+  <h2 class="section-title">Conclusión: tu próstata, tu calidad de vida</h2>
+  <p class="dropcap">Has llegado al final de esta guía, y eso ya dice mucho de ti: eres un hombre que decide tomar las riendas de su salud en lugar de resignarse. Felicidades por ello.</p>
+  <p>A lo largo de estas páginas has descubierto qué es la próstata y por qué cambia con los años; has aprendido a reconocer los síntomas y a separar los mitos de la realidad; sabes qué alimentos la inflaman y cuáles la protegen; entiendes el papel de la tamsulosina; tienes estrategias concretas para dormir mejor; conoces las señales de alarma y los exámenes preventivos; y, sobre todo, cuentas con un plan de 30 días y tres bonos para pasar a la acción.</p>
+  <div class="box box-quote">"La mayoría de los problemas de próstata no aparecen de un día para otro. Se desarrollan lentamente durante años. Cuanto antes tomes acción, mayores serán las probabilidades de mantener una vida activa, saludable y con mejor calidad de vida."</div>
+  <p>El conocimiento que ahora tienes es valioso, pero solo se transforma en bienestar cuando se aplica. No intentes cambiarlo todo de golpe. Empieza por la Semana 1 del plan, da un paso cada día, y sé paciente y amable contigo mismo. Los resultados llegan con la constancia.</p>
+  <p>Y recuerda siempre el pilar de toda esta guía: <strong>esta información acompaña, pero no sustituye a tu médico</strong>. Hazte tus chequeos, lleva tus dudas y tu checklist a la consulta, y construye una buena relación con tu profesional de salud. Tú y tu médico, juntos, sois el mejor equipo posible.</p>
+  <div class="page-num">Página <span>36</span></div>
+</div>
+
+<!-- ===== PÁGINA FINAL / CIERRE ===== -->
+<div class="page final-page">
+  <div style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:1000px;">
+    <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="60" cy="60" r="56" fill="rgba(255,255,255,0.12)" stroke="#ffd27a" stroke-width="3"/>
+      <path d="M60 86 C36 70 28 54 28 42 a14 14 0 0 1 32 -6 a14 14 0 0 1 32 6 c0 12 -8 28 -32 44z" fill="#ffd27a"/>
+    </svg>
+    <h1 style="color:#fff;font-size:40px;margin-top:30px;max-width:560px;">Gracias por cuidar de ti</h1>
+    <p style="font-size:20px;max-width:540px;margin-top:22px;opacity:.95;font-family:Georgia,serif;font-style:italic;">El mejor momento para empezar fue ayer. El segundo mejor momento es hoy. Tu calidad de vida está en tus manos, y dar el primer paso ya te convierte en un hombre que decide vivir mejor.</p>
+    <p style="font-size:18px;max-width:520px;margin-top:24px;opacity:.92;">Lee esta guía cuantas veces necesites, aplica el plan de 30 días con paciencia y vuelve a ella siempre que quieras retomar el rumbo. Tu cuerpo te lo agradecerá cada noche y cada mañana.</p>
+    <p style="margin-top:60px;font-size:13px;opacity:.85;max-width:520px;">Esta guía es de carácter informativo y no reemplaza la consulta médica profesional. Consulta siempre con tu médico antes de tomar decisiones sobre tu salud.</p>
+  </div>
+</div>
+
+</body>
+</html>
